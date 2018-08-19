@@ -37,3 +37,15 @@ It works for those classes which implements AutoClosable interface. e.g. Bufferr
 * Try to make the custom exception as Unchecked exception
 * Have Global exception handling
 * Try to avoid exception handling at lower level of application.
+
+## Some common Exception Handling questions
+* What is difference between Error and Exception 
+* What is the Exception Handling Hierarchy 
+* Difference between runtime exception and checked exception?
+* When should we use Checked Exceptions?
+* What does Exception propagation mean?
+* Why should type 'Exception' not be catched?
+* What are the best practices of Exception Handling?
+* How do you create a custom exception - checked and unchecked?
+* Is try without catch and finally allowed?
+* When is finally block NOT executed?
