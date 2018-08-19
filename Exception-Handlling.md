@@ -8,7 +8,7 @@
 * yes, but finally must be there
 * try without catch and finally is not allowed.
 
-**try with resources**
+## try with resources
 try with resources is used to reduce the lines of code used to write while working with some of the resource related tasks.
 It works for those classes which implements AutoClosable interface. e.g. BufferredReader
 
@@ -30,3 +30,9 @@ It works for those classes which implements AutoClosable interface. e.g. Bufferr
 			e.printStackTrace();
 		}`
 
+## Exception Handling best practices
+* Never hide Exception. At least log them
+* Do not use Exception handling for Flow control. They have significant performance impact
+* Think about user to give error message and think about support developer what information to log
+* Try to make the custom exception as Unchecked exception
+* Have Global exception handling
