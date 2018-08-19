@@ -1,0 +1,19 @@
+## Multithreading
+* Multithreading is a way to run multiple threads in parallel.
+
+**Thread Life Cycle **
+NEW, RUNNABLE, RUNNING, BLOCKED, TERMINATED
+
+**Thread Priority**
+1-10
+
+## Concurrency
+Executor is used to execute any task asynchronously i.e. in background.
+
+**Ways to create Executor**
+* Executors.NewSingleThreadExecutor()
+* Executors.NewFixedThreadPool()
+* Executors.NewScheduledThreadPool()
+* Executors.NewcachedThreadExecutor()
+
+
