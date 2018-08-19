@@ -1,7 +1,8 @@
 ## Multithreading
 * Multithreading is a way to run multiple threads in parallel.
 
-**Thread Life Cycle **
+**Thread Life Cycle**
+
 NEW, RUNNABLE, RUNNING, BLOCKED, TERMINATED
 
 **Thread Priority**
@@ -16,4 +17,5 @@ Executor is used to execute any task asynchronously i.e. in background.
 * Executors.NewScheduledThreadPool()
 * Executors.NewcachedThreadExecutor()
 
-
+**execute() vs submit() in Executor**
+execute() accepts Runnable while submit can accepts Callable or Runnable to execute thread. Callable can be used to return the current status. Also, this can be used to cancel the execution.
