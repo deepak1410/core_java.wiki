@@ -36,3 +36,4 @@ It works for those classes which implements AutoClosable interface. e.g. Bufferr
 * Think about user to give error message and think about support developer what information to log
 * Try to make the custom exception as Unchecked exception
 * Have Global exception handling
+* Try to avoid exception handling at lower level of application.
