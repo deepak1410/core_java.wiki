@@ -12,3 +12,21 @@
 try with resources is used to reduce the lines of code used to write while working with some of the resource related tasks.
 It works for those classes which implements AutoClosable interface. e.g. BufferredReader
 
+**Before Java-7**
+
+`try{
+	//open resources like File, Database connection, Sockets etc
+} catch (FileNotFoundException e) {
+	// Exception handling like FileNotFoundException, IOException etc
+}finally{
+	// close resources
+}`
+
+**From Java-7**
+`try (BufferedReader br = new BufferedReader(new FileReader(
+				"C:\\dpk.txt"))) {
+			System.out.println(br.readLine());
+		} catch (IOException e) {
+			e.printStackTrace();
+		}`
+
