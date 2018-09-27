@@ -8,22 +8,57 @@
 
 ## Java-7
 
-## Java-6
+## Java SE6
+* **Release Date: December 11, 2006**.
+* This release was called “Mustang”. Sun dropped .0 from the version and the version became Java SE6. Included features were:
+  - Scripting Language Support
+  - JAX-WS
+  - JAXB 2.0 and StAX parser
+  - JDBC 4.0
+  - Java Compiler API
+  - Pluggable annotations
+  - New GC algorithms
+  - Integrated Web Services
 
-## Java-5
+## J2SE 5.0
+* **Release Date: September 30, 2004**.
+* This release was called “Tiger”. Version was called 5.0 instead of 1.5. Included features were:
+  - Generics
+  - Annotations
+  - Autoboxing/unboxing
+  - Enumerations
+  - Varargs
+  - Enhanced for each loop
+  - Static imports
+  - New concurrency utilities in java.util.concurrent
+  - Scanner class for parsing data from various input streams and buffers.
 
-## Java-1.4
+## J2SE 1.4
+* **Release Date: February 6, 2002**.
+* This release was called “Merlin”. Included features were:
+  - Regular expressions
+  - assert keyword
+  - Exception chaining
+  - IPv6 support
+  - New I/O; NIO
+  - Logging API
+  - Image I/O API
+  - Integrated XML parser and XSLT processor (JAXP)
+  - Integrated security and cryptography extensions (JCE, JSSE, JAAS)
+  - Java Web Start
+  - Preferences API (java.util.prefs)
 
-## Java-1.3
-* **Release Date: may 8, 2000**
+
+## J2SE 1.3
+* **Release Date: May 8, 2000**
 * This release was called “Kestrel”. Included features were:
   - Java Naming and Directory Interface (JNDI)
   - Java Platform Debugger Architecture (JPDA)
   - JavaSound
   - Synthetic proxy classes
 
-## Java-1.2
-* **Release Date: December 8, 1998**
+## J2SE 1.2
+* **Release Date: December 8, 1998**. “J2SE” term was introduced to distinguish the code platform from J2EE and J2ME. Included features were:
 * This release was called “Playground”.Included features were:
   - Collections framework
   - Swing graphical API
@@ -33,7 +68,7 @@
   - Audio support in Applets
 
 
-## Java-1
+## JDK 1
 * **Release Date: January 23, 1996** (named Oak)
 * The first stable version, JDK 1.0.2, was called Java 1.
 * On February 19, 1997, JDK 1.1 was released having a list of big features such as:
