@@ -2,13 +2,51 @@
 
 ## Java-10
 
-## Java-9
+## Java SE 9
+* **Release Date: July 27, 2017**.
+* Included features were:
+  - JShell REPL(Read-Evaluate-Print-Loop)
+  - Factory Methods for Immutable List, Set, Map and Map.Entry
+  - Private methods in Interfaces
+  - Java 9 Module System
+  - HTTP 2 Client
+  - Multi-Resolution Image API
+  - Reactive Streams
+  - Diamond Operator for Anonymous Inner Class
+  - Process API Improvements
+  - Try With Resources Improvement
+  - CompletableFuture API Improvements
+  - Optional Class Improvements
+  - Stream API Improvements
+  - Enhanced @Deprecated annotation
 
-## Java-8
+## Java SE 8
+* **Release Date: March 18, 2014**.
+* Code name culture dropped. Included features were:
+  - Lambda Expressions
+  - Functional interface and default methods
+  - Stream API
+  - New Date and Time API
+  - Optionals
+  - Nashorn – JavaScript runtime which allows developers to embed JavaScript code within applications
+  - Unsigned Integer Arithmetic
+  - Remove the permanent generation from GC
+  - Concurrent Accumulators
 
-## Java-7
+## Java SE 7
+* **Release Date: July 28, 2011**.
+* This release was called “Dolphin”. Sun dropped .0 from the version and the version became Java SE6. Included features were:
+  - Strings in switch Statement
+  - Try with Resources
+  - Multiple Exception Handling
+  - JVM Support for Dynamic Languages
+  - Java nio Package
+  - Binary Literals, underscore in numeric literals
+  - Automatic null Handling
+  - The Diamond Operator
+  - Type Inference for Generic Instance Creation
 
-## Java SE6
+## Java SE 6
 * **Release Date: December 11, 2006**.
 * This release was called “Mustang”. Sun dropped .0 from the version and the version became Java SE6. Included features were:
   - Scripting Language Support
