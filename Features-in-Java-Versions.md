@@ -15,6 +15,12 @@
 ## Java-1.4
 
 ## Java-1.3
+* **Release Date: may 8, 2000**
+* This release was called “Kestrel”. Included features were:
+  - Java Naming and Directory Interface (JNDI)
+  - Java Platform Debugger Architecture (JPDA)
+  - JavaSound
+  - Synthetic proxy classes
 
 ## Java-1.2
 * **Release Date: December 8, 1998**
