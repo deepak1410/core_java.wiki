@@ -6,7 +6,8 @@
   - Local-Variable Type Inference
   - Heap Allocation on Alternative Memory Devices
   - Garbage-Collector Interface
-  [Java-10 Features](https://howtodoinjava.com/java10/java10-features/)
+
+[Java-10 Features](https://howtodoinjava.com/java10/java10-features/)
 
 ## Java SE 9
 * **Release Date: July 27, 2017**.
