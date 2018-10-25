@@ -28,4 +28,15 @@
 **Young-Genration and Old-Generation heap area**
 
 ### Garbage Collector
+**Steps:**
+* Marking
+* Normal Deletion
+* Deletion with Compacting
+
+**Garbage Collector Types:**
+* Serial GC
+* Parallel FC
+* Mostly Concurrent GC
+
+
 
