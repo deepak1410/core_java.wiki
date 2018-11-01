@@ -5,7 +5,7 @@ Following are some of the common ways to ensure Thread Safety In Java:-
 
 **Synchronized context**
 
-**Singleton **
+**Singleton**
 
 **Immutable** 
 
