@@ -30,3 +30,6 @@ execute() accepts Runnable while submit can accepts Callable or Runnable to exec
    - Yes, if the child thread is a daemon thread. No, if the child thread is not daemon thread. 
    - To make a child daemon thread, use setDaemon(true)
 
+* **Is it mandatory to define start() and run() methods in the user defined thread class?**
+  - If the thread class is extending Thread class then not mandatory but it is good to implement run() method.
+  - If the thread class is implementing Runnable interface then it is mandatory to implement run() method.
