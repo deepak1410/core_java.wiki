@@ -37,3 +37,7 @@ execute() accepts Runnable while submit can accepts Callable or Runnable to exec
 * **Why do we call start() method to execute run() method? Why can't we directly call run() method?**
   - If we directly execute run() method then It will execute like normal method call in a single threaded environment. It will not spawn new thread.
   - Why start() method is called before run() method is because start() method does many things before executing the run() method like whether this thread exists, whether this thread is ready to run, it registers on the register, add to threadPool and so on. All this thread is done by JVM so that we don't have to do these steps.
+
+* **What is the thread priority range and what is the default priority of any thread?**
+  - Thread priority ranges from 1-10 where 1 being the lowest priority and 10 being the highest priority.
+  - For main thread the default priority is 5. For child threads the default priority is inherited from main thread while it was created.
