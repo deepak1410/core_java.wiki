@@ -40,4 +40,4 @@ execute() accepts Runnable while submit can accepts Callable or Runnable to exec
 
 * **What is the thread priority range and what is the default priority of any thread?**
   - Thread priority ranges from 1-10 where 1 being the lowest priority and 10 being the highest priority.
-  - For main thread the default priority is 5. For child threads the default priority is inherited from main thread while it was created.
+  - For main thread the default priority is 5. For child threads the default priority is inherited from it's parent thread when it was created.
